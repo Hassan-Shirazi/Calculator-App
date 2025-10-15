@@ -6,7 +6,7 @@ A simple, clean, and fully functional **Calculator** built using **HTML**, **CSS
 
 ## 🌐 Live Demo
 
-🔗 [View Live Calculator](https://hassan-shirazi.github.io/Calculator-App/)  
+🔗 [View Live Calculator](https://m-yaseen16.github.io/Calculator-App/)  
 <!-- Replace '#' with your live demo link -->
 
 ---
@@ -35,5 +35,5 @@ To run the calculator locally:
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Hassan-Shirazi/Calculator-App.git
+   git clone https://github.com/m-yaseen16/Calculator-App.git
    cd calculator-app
